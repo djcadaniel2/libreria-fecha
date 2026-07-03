@@ -1,6 +1,6 @@
 #Fechas
 
-Una utitlidad para manejajr fechas con formato timestamp y long time.
+Una utitidad para manejar fechas con formato timestamp y long time.
 
 #Install
 
